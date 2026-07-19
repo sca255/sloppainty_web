@@ -1,0 +1,191 @@
+[
+  {
+    "name": "にじみスプレー",
+    "size": 200.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "にじみスプレー.png"
+  },
+  {
+    "name": "にじみスプレー",
+    "size": 200.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "にじみスプレー.png"
+  },
+  {
+    "name": "飛沫１",
+    "size": 250.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "飛沫１.png"
+  },
+  {
+    "name": "飛沫１",
+    "size": 250.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "飛沫１.png"
+  },
+  {
+    "name": "繊維C",
+    "size": 150.0,
+    "opacity": 100,
+    "hardness": 1,
+    "filename": "繊維C.png"
+  },
+  {
+    "name": "繊維C",
+    "size": 150.0,
+    "opacity": 100,
+    "hardness": 1,
+    "filename": "繊維C.png"
+  },
+  {
+    "name": "白ほわ丸",
+    "size": 300.0,
+    "opacity": 100,
+    "hardness": 80,
+    "filename": "白ほわ丸.png"
+  },
+  {
+    "name": "ガーゼ",
+    "size": 150.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "ガーゼ.png"
+  },
+  {
+    "name": "ガーゼ",
+    "size": 150.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "ガーゼ.png"
+  },
+  {
+    "name": "雲ガーゼ",
+    "size": 150.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "雲ガーゼ.png"
+  },
+  {
+    "name": "雲ガーゼ",
+    "size": 150.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "雲ガーゼ.png"
+  },
+  {
+    "name": "カケアミ1カケ",
+    "size": 100.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "カケアミ1カケ.png"
+  },
+  {
+    "name": "カケアミ1カケ",
+    "size": 100.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "カケアミ1カケ.png"
+  },
+  {
+    "name": "カケアミ4カケ",
+    "size": 150.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "カケアミ4カケ.png"
+  },
+  {
+    "name": "カケアミ4カケ",
+    "size": 150.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "カケアミ4カケ.png"
+  },
+  {
+    "name": "カケアミ(トーン削り用)",
+    "size": 200.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "カケアミトーン削り用.png"
+  },
+  {
+    "name": "カケアミ(トーン削り用)",
+    "size": 200.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "カケアミトーン削り用.png"
+  },
+  {
+    "name": "星",
+    "size": 60.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "星.png"
+  },
+  {
+    "name": "星",
+    "size": 60.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "星.png"
+  },
+  {
+    "name": "メロディ",
+    "size": 80.0,
+    "opacity": 100,
+    "hardness": 80,
+    "filename": "メロディ.png"
+  },
+  {
+    "name": "メロディ",
+    "size": 80.0,
+    "opacity": 100,
+    "hardness": 80,
+    "filename": "メロディ.png"
+  },
+  {
+    "name": "ヒビ割れ",
+    "size": 120.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "ヒビ割れ.png"
+  },
+  {
+    "name": "ヒビ割れ",
+    "size": 120.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "ヒビ割れ.png"
+  },
+  {
+    "name": "波線",
+    "size": 10.0,
+    "opacity": 100,
+    "hardness": 80,
+    "filename": "波線.png"
+  },
+  {
+    "name": "波線",
+    "size": 10.0,
+    "opacity": 100,
+    "hardness": 80,
+    "filename": "波線.png"
+  },
+  {
+    "name": "ギザギザ",
+    "size": 20.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "ギザギザ.png"
+  },
+  {
+    "name": "ギザギザ",
+    "size": 20.0,
+    "opacity": 100,
+    "hardness": 100,
+    "filename": "ギザギザ.png"
+  }
+]
