@@ -42,12 +42,16 @@ jobs:
 
       - name: Install & build (bun)
         if: steps.pm.outputs.runtime == 'bun'
+        env:
+          GITHUB_PAGES: true
         run: |
           bun install
           bun run build
 
       - name: Install & build (npm)
         if: steps.pm.outputs.runtime == 'npm'
+        env:
+          GITHUB_PAGES: true
         run: |
           npm ci
           npm run build
